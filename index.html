@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retro-futurism UI kit · Concept demo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;600&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/components.css">
+<style>
+  .swatch { height: 64px; border: var(--rf-border); border-radius: var(--rf-radius); }
+  .row { display: flex; flex-wrap: wrap; gap: var(--rf-space-3); align-items: center; }
+</style>
+</head>
+<body class="rf-page">
+<main class="rf-wrap">
+  <header class="rf-panel__head">
+    <div>
+      <span class="rf-tag rf-tag--accent">Concept demo</span>
+      <h1 class="rf-h1" style="margin-top:12px">Retro-futurism UI kit</h1>
+      <p class="rf-muted">Cream, charcoal and orange. Screen-print inspired panels, tags, plus marks and barcode strips. Sample content only.</p>
+    </div>
+    <div class="rf-barcode" aria-hidden="true"></div>
+  </header>
+
+  <section class="rf-panel" aria-labelledby="palette">
+    <div class="rf-panel__head"><h2 class="rf-h2" id="palette">01 · Palette</h2><span class="rf-tag">Tokens</span></div>
+    <div class="rf-grid">
+      <div><div class="swatch" style="background:var(--rf-cream)"></div><p>Cream #F1EBDF<br><span class="rf-muted">Background</span></p></div>
+      <div><div class="swatch" style="background:var(--rf-parchment)"></div><p>Parchment #EAE2D3<br><span class="rf-muted">Panels</span></p></div>
+      <div><div class="swatch" style="background:var(--rf-charcoal)"></div><p>Charcoal #2F2E2A<br><span class="rf-muted">Text and ink</span></p></div>
+      <div><div class="swatch" style="background:var(--rf-orange)"></div><p>Orange #F65120<br><span class="rf-muted">Main accent</span></p></div>
+      <div><div class="swatch" style="background:var(--rf-graphite)"></div><p>Graphite #514C43<br><span class="rf-muted">Secondary text</span></p></div>
+      <div><div class="swatch" style="background:var(--rf-rust)"></div><p>Rust #AC310D<br><span class="rf-muted">Backup accent only</span></p></div>
+    </div>
+  </section>
+
+  <hr class="rf-rule">
+
+  <section class="rf-panel" aria-labelledby="dash">
+    <div class="rf-panel__head"><h2 class="rf-h2" id="dash">02 · Mission dashboard panel</h2><span class="rf-tag">Sample data</span></div>
+    <div class="rf-grid">
+      <div class="rf-stat"><span class="rf-stat__value">12</span><span class="rf-stat__label">Stages mapped</span></div>
+      <div class="rf-stat"><span class="rf-stat__value">7</span><span class="rf-stat__label">Decision gates</span></div>
+      <div class="rf-stat"><span class="rf-stat__value">70%</span><span class="rf-stat__label">Example progress</span>
+        <div class="rf-bar" role="img" aria-label="70 percent"><span style="width:70%"></span></div></div>
+    </div>
+  </section>
+
+  <hr class="rf-rule">
+
+  <section class="rf-panel" aria-labelledby="ui">
+    <div class="rf-panel__head"><h2 class="rf-h2" id="ui">03 · Buttons, tags, links</h2><span class="rf-tag">Components</span></div>
+    <div class="row">
+      <a class="rf-btn" href="#">Primary action</a>
+      <a class="rf-btn rf-btn--ghost" href="#">Secondary</a>
+      <span class="rf-tag">Status · Draft</span>
+      <span class="rf-tag rf-tag--accent">Accent tag</span>
+      <a class="rf-link" href="#">Text link</a>
+    </div>
+    <p class="rf-muted" style="margin-top:16px">Contrast notes: charcoal on cream is 11.45:1 and graphite on cream is 7.18:1 (both pass WCAG AA). Charcoal on orange is 3.96:1, so it is for large text only; cream on orange is 2.89:1 and fails. Orange is used for marks, rules, borders and fills, not behind small text. Taupe is decorative only.</p>
+  </section>
+
+  <footer style="margin-top:32px" class="rf-muted">Built by 48PEGASUS · <a class="rf-link" href="https://jgbrowning.com">jgbrowning.com</a></footer>
+</main>
+</body>
+</html>

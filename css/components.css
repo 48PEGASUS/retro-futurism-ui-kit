@@ -1,0 +1,49 @@
+/* Retro-futurism UI kit: components. Requires tokens.css. */
+.rf-page { background: var(--rf-bg); color: var(--rf-text); font: var(--rf-size-body)/var(--rf-leading) var(--rf-font-body); margin: 0; }
+.rf-wrap { max-width: 1120px; margin: 0 auto; padding: var(--rf-space-8) var(--rf-space-4); }
+.rf-h1 { font: 700 var(--rf-size-h1)/1.15 var(--rf-font-display); letter-spacing: .02em; text-transform: uppercase; margin: 0 0 var(--rf-space-3); }
+.rf-h2 { font: 700 var(--rf-size-h2)/1.2 var(--rf-font-display); text-transform: uppercase; margin: 0 0 var(--rf-space-2); }
+.rf-muted { color: var(--rf-text-muted); }
+
+/* Label tag: small mono caps in a bordered box */
+.rf-tag { display: inline-block; font: 600 var(--rf-size-label)/1 var(--rf-font-label); letter-spacing: .12em; text-transform: uppercase;
+  padding: 5px 8px; border: var(--rf-border); border-radius: var(--rf-radius); color: var(--rf-text); background: transparent; }
+.rf-tag--accent { border-color: var(--rf-accent); box-shadow: inset 4px 0 0 var(--rf-accent); padding-left: 12px; }
+
+/* Poster frame panel with corner plus marks */
+.rf-panel { position: relative; background: var(--rf-surface); border: var(--rf-border); border-radius: var(--rf-radius); padding: var(--rf-space-6); }
+.rf-panel::before, .rf-panel::after { content: "+"; position: absolute; font: 700 14px/1 var(--rf-font-label); color: var(--rf-accent); }
+.rf-panel::before { top: -9px; left: -6px; }
+.rf-panel::after { bottom: -8px; right: -6px; }
+.rf-panel__head { display: flex; justify-content: space-between; align-items: center; gap: var(--rf-space-3);
+  border-bottom: var(--rf-border); padding-bottom: var(--rf-space-2); margin-bottom: var(--rf-space-4); }
+
+/* Mission-dashboard stat */
+.rf-stat { display: grid; gap: var(--rf-space-1); }
+.rf-stat__value { font: 700 22px/1 var(--rf-font-display); }
+.rf-stat__label { font: 600 var(--rf-size-label)/1.2 var(--rf-font-label); letter-spacing: .1em; text-transform: uppercase; color: var(--rf-text-muted); }
+
+/* Barcode strip (pure CSS, decorative) */
+.rf-barcode { height: 28px; width: 140px; background: repeating-linear-gradient(90deg,
+  var(--rf-charcoal) 0 2px, transparent 2px 4px, var(--rf-charcoal) 4px 5px, transparent 5px 8px,
+  var(--rf-charcoal) 8px 11px, transparent 11px 13px); }
+
+/* Buttons */
+.rf-btn { display: inline-block; font: 700 var(--rf-size-small)/1 var(--rf-font-label); letter-spacing: .1em; text-transform: uppercase;
+  padding: 11px 16px; border: var(--rf-border); border-radius: var(--rf-radius); background: var(--rf-charcoal); color: var(--rf-cream);
+  text-decoration: none; cursor: pointer; transition: background var(--rf-dur) var(--rf-ease), color var(--rf-dur) var(--rf-ease); }
+.rf-btn:hover, .rf-btn:focus-visible { background: var(--rf-cream); color: var(--rf-charcoal); border-color: var(--rf-accent); box-shadow: 3px 3px 0 var(--rf-accent); }
+.rf-btn--ghost { background: transparent; color: var(--rf-text); }
+.rf-btn:focus-visible { outline: 2px solid var(--rf-accent); outline-offset: 3px; }
+
+/* Links */
+.rf-link { color: var(--rf-text); text-decoration: underline; text-decoration-color: var(--rf-accent); text-underline-offset: 3px; text-decoration-thickness: 2px; }
+.rf-link:hover { text-decoration-thickness: 3px; }
+
+/* Progress bar */
+.rf-bar { height: 8px; border: var(--rf-border); background: var(--rf-cream); }
+.rf-bar > span { display: block; height: 100%; background: var(--rf-accent); }
+
+/* Grid helpers */
+.rf-grid { display: grid; gap: var(--rf-space-4); grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.rf-rule { border: 0; border-top: var(--rf-border); margin: var(--rf-space-6) 0; }

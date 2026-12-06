@@ -1,0 +1,52 @@
+/* Retro-futurism UI kit: design tokens
+   Palette: cream, charcoal and orange. Rust is a backup accent only. */
+:root {
+  /* Core palette */
+  --rf-cream: #F1EBDF;        /* page background */
+  --rf-parchment: #EAE2D3;    /* panels and cards */
+  --rf-charcoal: #2F2E2A;     /* primary text and heavy ink */
+  --rf-graphite: #514C43;     /* secondary text and UI lines */
+  --rf-taupe: #A69E8E;        /* decoration only (fails contrast as text) */
+  --rf-orange: #F65120;       /* main accent */
+  --rf-rust: #AC310D;         /* backup accent only */
+
+  /* Semantic roles */
+  --rf-bg: var(--rf-cream);
+  --rf-surface: var(--rf-parchment);
+  --rf-text: var(--rf-charcoal);
+  --rf-text-muted: var(--rf-graphite);
+  --rf-line: var(--rf-graphite);
+  --rf-accent: var(--rf-orange);
+  /* Contrast (WCAG): charcoal on cream 11.45, graphite on cream 7.18, charcoal on orange 3.96 (large text only),
+     cream on orange 2.89 (fails). Use orange for fills, rules, marks and borders, not behind small text. */
+
+  /* Type */
+  --rf-font-display: "Courier Prime", ui-monospace, "Courier New", monospace;
+  --rf-font-body: "Courier Prime", ui-monospace, "Courier New", monospace;
+  --rf-font-label: "Azeret Mono", ui-monospace, monospace;
+  --rf-size-h1: 24px;
+  --rf-size-h2: 17px;
+  --rf-size-h3: 16px;
+  --rf-size-body: 14px;
+  --rf-size-small: 12px;
+  --rf-size-label: 11px;
+  --rf-leading: 1.4;
+
+  /* Shape and spacing */
+  --rf-radius: 2px;
+  --rf-border: 1.5px solid var(--rf-line);
+  --rf-space-1: 4px;
+  --rf-space-2: 8px;
+  --rf-space-3: 12px;
+  --rf-space-4: 16px;
+  --rf-space-6: 24px;
+  --rf-space-8: 32px;
+
+  /* Motion: still by default, move only on hover or focus */
+  --rf-ease: cubic-bezier(.2, .7, .2, 1);
+  --rf-dur: 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --rf-dur: 0ms; }
+}
